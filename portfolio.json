@@ -1,0 +1,7 @@
+{
+  "title": "Application de Gestion des Réservations d'Hôtel",
+  "description": "Application de gestion des réservations d'hôtel permettant aux utilisateurs de consulter les chambres disponibles, effectuer des réservations, gérer les clients et les réservations via une interface web intuitive développée avec Angular pour le frontend et Spring Boot pour le backend. Les données sont stockées et gérées dans une base MySQL.",
+  "technologies": ["Angular", "Spring Boot", "MySQL", "Bootstrap"],
+  "videoEmbedUrl": "https://www.youtube.com/embed/kutXgPyX_ZY",
+  "liveUrl": "https://www.monsite.com/hotel-reservation-demo"
+}
